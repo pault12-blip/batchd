@@ -1,0 +1,29 @@
+--b1
+Content-Type: application/http
+Content-Id: users
+
+GET http://127.0.0.1:9001/medium HTTP/1.1
+Accept: text/plain
+
+--b1
+Content-Type: application/http
+Content-Id: stock
+
+GET http://127.0.0.1:9002/slow HTTP/1.1
+
+--b1
+Content-Type: application/http
+Content-Id: ping
+
+GET http://127.0.0.1:9002/fast HTTP/1.1
+
+--b1
+Content-Type: application/http
+Content-Id: charge
+
+POST http://127.0.0.1:9001/echo HTTP/1.1
+Content-Type: application/json
+
+{"user": 42, "amount": 500}
+--b1--
+
