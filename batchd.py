@@ -123,10 +123,11 @@ def encode_part(boundary, name, status, reason, headers, data):
         + b"\r\n\r\n" + data + b"\r\n"
     )
 
+# 90 seconds!
 
 class Handler(BaseHTTPRequestHandler):
     protocol_version = "HTTP/1.1"
-    timeout_s = 10
+    timeout_s = 90
     max_parallel = 32
     max_body = 10 * 1024 * 1024
 

@@ -16,7 +16,7 @@ import threading
 import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-DELAYS = {"/fast": 0.05, "/medium": 0.6, "/slow": 2.0, "/echo": 0.0}
+DELAYS = {"/fast": 0.05, "/medium": 0.6, "/slow": 10.0, "/echo": 0.0}
 
 
 class Handler(BaseHTTPRequestHandler):
